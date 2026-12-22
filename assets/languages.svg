@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="222" viewBox="0 0 420 222" role="img" aria-label="Most used languages">
+  <title>Most used languages</title>
+  <style>
+    .title { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #58a6ff; }
+    .lang  { font: 400 13px 'Segoe UI', Ubuntu, Sans-Serif; fill: #c9d1d9; }
+    .pct   { font: 600 13px 'Segoe UI', Ubuntu, Sans-Serif; fill: #8b949e; }
+    .item  { opacity: 0; animation: fade .5s ease-in-out forwards; }
+    .bar   { animation: grow 1s ease-in-out forwards; transform-box: fill-box; transform-origin: left; transform: scaleX(0); }
+    @keyframes fade { to { opacity: 1; } }
+    @keyframes grow { to { transform: scaleX(1); } }
+  </style>
+  <rect x="0.5" y="0.5" rx="8" width="419" height="221" fill="#0d1117" stroke="#30363d"/>
+  <text x="25" y="38" class="title">💻 Most Used Languages</text>
+  <clipPath id="clip"><rect x="25" y="62" width="370" height="10" rx="5"/></clipPath>
+  <g clip-path="url(#clip)"><g class="bar"><rect x="25.00" y="62" width="185.92" height="10" fill="#00B4AB"/><rect x="210.92" y="62" width="160.05" height="10" fill="#b07219"/><rect x="370.97" y="62" width="11.93" height="10" fill="#3572A5"/><rect x="382.89" y="62" width="3.34" height="10" fill="#663399"/><rect x="386.23" y="62" width="3.29" height="10" fill="#e34c26"/><rect x="389.53" y="62" width="3.29" height="10" fill="#f1e05a"/><rect x="392.81" y="62" width="2.19" height="10" fill="#8b949e"/></g></g>
+  <g class="item" style="animation-delay:0.30s" transform="translate(25,104)"><circle cx="6" cy="-4" r="6" fill="#00B4AB"/><text x="20" y="0" class="lang">Dart</text><text x="165" y="0" class="pct" text-anchor="end">50.2%</text></g><g class="item" style="animation-delay:0.45s" transform="translate(215,104)"><circle cx="6" cy="-4" r="6" fill="#b07219"/><text x="20" y="0" class="lang">Java</text><text x="165" y="0" class="pct" text-anchor="end">43.3%</text></g><g class="item" style="animation-delay:0.60s" transform="translate(25,132)"><circle cx="6" cy="-4" r="6" fill="#3572A5"/><text x="20" y="0" class="lang">Python</text><text x="165" y="0" class="pct" text-anchor="end">3.2%</text></g><g class="item" style="animation-delay:0.75s" transform="translate(215,132)"><circle cx="6" cy="-4" r="6" fill="#663399"/><text x="20" y="0" class="lang">CSS</text><text x="165" y="0" class="pct" text-anchor="end">0.9%</text></g><g class="item" style="animation-delay:0.90s" transform="translate(25,160)"><circle cx="6" cy="-4" r="6" fill="#e34c26"/><text x="20" y="0" class="lang">HTML</text><text x="165" y="0" class="pct" text-anchor="end">0.9%</text></g><g class="item" style="animation-delay:1.05s" transform="translate(215,160)"><circle cx="6" cy="-4" r="6" fill="#f1e05a"/><text x="20" y="0" class="lang">JavaScript</text><text x="165" y="0" class="pct" text-anchor="end">0.9%</text></g><g class="item" style="animation-delay:1.20s" transform="translate(25,188)"><circle cx="6" cy="-4" r="6" fill="#8b949e"/><text x="20" y="0" class="lang">Other</text><text x="165" y="0" class="pct" text-anchor="end">0.6%</text></g>
+</svg>

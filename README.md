@@ -1,65 +1,69 @@
-<h1 align="center">Hi 👋, I'm Peracio AKA (PeFz)</h1>
-<h3 align="center">Software Engineering Student @ UDESC | Dev Backend </h3>
+<h1 align="center">Hi there 👋, I'm Peracio <sub>(aka PeFz)</sub></h1>
 
----
+<p align="center">
+  <b>Software Engineering student @ UDESC · Backend & Mobile Developer</b><br/>
+  Currently building cross-platform apps with <b>Flutter</b> 💙
+</p>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://www.linkedin.com/in/peracio-zacchi-184bab274/" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/peracio-zacchi-184bab274/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://instagram.com/zacchi.pefz" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="@zacchi.pefz" height="30" width="40" />
+  <a href="https://instagram.com/zacchi.pefz" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+  <a href="mailto:zacchiperacio@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
 
 ---
 
-<h3 align="left">Languages and Tools I work with:</h3>
+### 🙋‍♂️ About me
+
+I'm a Software Engineering student at **UDESC (CEAVI – Alto Vale)**, from Brazil 🇧🇷, passionate about turning ideas into working software. I started out on the **backend** (Java, PHP, SQL) and I'm now diving deep into **mobile development** — first with native Android and, right now, with **Flutter & Dart**.
+
+- 🔭 Currently working with **Flutter**, building apps that consume REST APIs and microservices
+- 🌱 Learning: Flutter state management, clean architecture and software design
+- 🧩 Practicing algorithms & data structures on **LeetCode**
+- 🎯 Goal: grow as a developer and land my first role in the industry
+- 💬 Ask me about **Java, Flutter, PHP or SQL**
+
+---
+
+### 🛠️ Tech stack
+
 <p align="left">
-  <a href="https://developer.android.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-  </a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-  </a>
-  <a href="https://www.php.net" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/>
-  </a>
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/>
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  </a>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,java,androidstudio,php,python&theme=dark" alt="Main languages"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,html,css,js,git&theme=dark" alt="Databases and tools"/>
 </p>
 
 ---
 
+### 📊 Most used languages
 
-<h3 align="left">🧩 Projects I've worked on:</h3>
+<p align="left">
+  <img src="./assets/languages.svg" alt="Most used languages"/>
+</p>
 
-- 🏠 **Smart Device Manager** – Java, Swing, JDBC, PostgreSQL  
-  _Prototype to manage smart devices with trigger logic (academic)_
-
-- 💸 **ATM Simulation** – Java, JDBC, PostgreSQL  
-  _Basic terminal banking system with account operations_
-
-- 🛍️ **Product Catalog Web App** – PHP, HTML, CSS, JS  
-  _Simple marketplace with seller contact feature_
+<sub>Generated automatically from my repositories by a <a href=".github/workflows/update-readme.yml">GitHub Action</a>.</sub>
 
 ---
 
-<h3 align="left">🧠 Currently:</h3>
+### 🚀 Featured projects
 
-- 🎓 Studying Software Engineering @ UDESC   
-- 🚀 Learning and building to transition into development roles
+| Project | Description | Stack |
+|---|---|---|
+| 📱 [**Achados e Perdidos – UDESC**](https://github.com/PeFz/trabalho03Ddm) | Cross-platform lost & found app for the university, fully online, integrated with a microservices backend via REST/JSON and JWT auth. Includes QR Code pickup vouchers. | Flutter · Dart · Dio |
+| 🌿 [**PlantCare**](https://github.com/PeFz/trabalho01Ddm) | Native Android app to manage house plants: watering reminders, camera, device sensors and background services. | Java · Android · MVVM · Room · Retrofit |
+| 🏠 [**Seasy – Smart Device Manager**](https://github.com/PeFz/Seasy) | Desktop prototype to manage smart devices with trigger-based automation logic. | Java · Swing · JDBC · PostgreSQL |
+| 🧠 [**LeetCode Solutions**](https://github.com/PeFz/LeetCodes) | My LeetCode solutions organized by topic and difficulty, focused on clean and readable logic. | PHP |
+| 💸 **ATM Simulation** | Terminal banking system with account operations and persistence. | Java · JDBC · PostgreSQL |
+| 🛍️ **Product Catalog Web App** | Simple marketplace with a seller contact feature. | PHP · HTML · CSS · JS |
+
+---
+
+<p align="center">
+  <i>“Learning by building, one commit at a time.”</i> ⚡
+</p>

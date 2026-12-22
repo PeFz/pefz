@@ -1,16 +1,38 @@
-name: Update README with private stats
+name: Update languages card
 
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: "0 6 * * *"   # every day at 06:00 UTC
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/generate_languages.py"
+      - ".github/workflows/update-readme.yml"
+
+permissions:
+  contents: write
 
 jobs:
-  build:
+  languages:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2
-      - name: Generate Stats
-        run: echo "✅ GH_TOKEN funcionando com repositórios privados!"
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate languages SVG
+        run: python scripts/generate_languages.py
         env:
-          GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
+          # GH_TOKEN (personal token with `repo` scope) also counts private repos.
+          GH_TOKEN: ${{ secrets.GH_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/languages.svg
+          git diff --cached --quiet || git commit -m "chore: update languages card"
+          git push
